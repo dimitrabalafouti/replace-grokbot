@@ -1,0 +1,15 @@
+[Unit]
+Description=Telegram X search bot
+After=network-online.target xb-chrome.service
+Wants=network-online.target xb-chrome.service
+
+[Service]
+User=xbrowser
+WorkingDirectory=/opt/xbot
+EnvironmentFile=/opt/xbot/.env
+ExecStart=/opt/xbot/venv/bin/python /opt/xbot/bot.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
