@@ -10,6 +10,8 @@ EnvironmentFile=/opt/xbot/.env
 ExecStart=/opt/xbot/venv/bin/python /opt/xbot/bot.py
 Restart=always
 RestartSec=10
+StandardOutput=append:/var/log/xbot.log
+StandardError=append:/var/log/xbot.log
 
 [Install]
 WantedBy=multi-user.target
