@@ -164,10 +164,10 @@ async def guard(update: Update) -> bool:
 
 HELP = (
     "Send any text to search X (latest posts).\n\n"
-    "/search <query> – search now\n"
-    f"/watch <minutes> <query> – check every N minutes (min {MIN_INTERVAL_MIN}), send only new posts\n"
+    "/search &lt;query&gt; – search now\n"
+    f"/watch &lt;minutes&gt; &lt;query&gt; – check every N minutes (min {MIN_INTERVAL_MIN}), send only new posts\n"
     "/watches – list watches\n"
-    "/unwatch <id> – stop a watch\n\n"
+    "/unwatch &lt;id&gt; – stop a watch\n\n"
     "X search operators work, e.g.\n"
     '<code>"ai agents" lang:en -filter:replies min_faves:20</code>\n'
     "<code>from:elonmusk since:2026-12-01</code>"
